@@ -1,0 +1,7 @@
+You're looking for a brief summary of the HTML section in your Sigma web development course.
+
+In Video 2 (Your First HTML Website), we cover the basics of HTML, including its purpose and syntax. Specifically, at timestamp 914 seconds, we discuss that this is where you would write the actual HTML code in an HTML file. 
+
+However, it seems like the user might be referring to the "where is html" concluded part. Unfortunately, I couldn't find any direct information about this particular topic in our previous course content.
+
+Can you please provide more context or clarify what exactly you're trying to understand?
